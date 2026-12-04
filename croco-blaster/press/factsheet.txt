@@ -1,0 +1,30 @@
+CROCO BLASTER: IDLE SHOOTER - FACT SHEET
+
+Developer:     The Archeoveloper (solo indie developer)
+Release date:  30 November 2026
+Platform:      Android (Google Play)
+Price:         Free to play, optional in-app purchases. Rewarded videos only when the player chooses one: no forced ads.
+Languages:     English, Italian, German, French, Spanish, Portuguese (Brazil), Japanese, Korean, Chinese (Simplified), Chinese (Traditional)
+Google Play:   https://play.google.com/store/apps/details?id=com.ricca.crocoblaster
+Press kit:     https://ilrancio.github.io/croco-blaster/press/
+Contact:       thearcheoveloper@gmail.com
+
+ABOUT
+Croco Blaster is a cute idle shooter where a big crocodile and its squad of baby crocs fire on their own, merge guns from Twig to Galaxy and raise Buddies that evolve. Earn even while the game is closed, then Molt (the game's prestige) to shed your skin and unlock permanent upgrades. Part auto shooter, part merge game, part idle RPG.
+
+FEATURES
+- Cross the marshes: green bogs, the Frozen Marsh, then the Volcanic and Crystal Marshes past Marsh 100
+- Merge guns: 8 gun types whose look changes as they climb the grades
+- Collect Buddies: fireflies, tadpoles, dragonflies, snails, toads, kingfishers, turtles and more, each with 5 forms
+- Wear hats: over 30 hats with bonuses, including seasonal ones
+- Molt and grow: start over with permanent power from the Molt tree
+- Bosses, the Weekly Boss, the Rescue, the Pond, Expeditions, Marsh Events and a 30-day Ranger Pass
+- Offline earnings, plays without a connection, one-handed, a few minutes at a time
+
+CREDITS
+Game: The Archeoveloper
+Art: made with AI image tools (Google Gemini), then cut, cleaned and assembled for the game by the developer
+Music: "Windle Pixel and His Banjo Buddies" by Eric Matyas, www.soundimage.org (CC BY 3.0)
+
+USE OF THESE MATERIALS
+Screenshots, art, logo and videos may be used freely in articles, videos and streams about Croco Blaster.
